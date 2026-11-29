@@ -1,5 +1,7 @@
 # gld-kiln-go
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 From-scratch Kiln for Go. The module is `github.com/leo-gan/gld-kiln-go`.
 The import name is `kiln`. The generator command is `gld-kilngen-go`.
 
